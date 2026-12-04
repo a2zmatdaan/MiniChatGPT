@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0b1020" />
+<meta name="description" content="Google ka Bhai — एक दोस्ताना AI चैट अनुभव।" />
+<title>Google ka Bhai 😎</title>
+<style>
+:root{color-scheme:dark;--bg:#090e1b;--panel:#111a2b;--panel2:#172238;--line:#26334b;--text:#edf3ff;--muted:#94a3bb;--accent:#7c9cff;--accent2:#9a7cff;--good:#4ade80;--danger:#fb7185;--shadow:0 18px 60px #0006}
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif;background:radial-gradient(1000px 600px at 10% -10%,#26386b66,transparent 60%),radial-gradient(900px 600px at 100% 100%,#482d6b44,transparent 60%),var(--bg);color:var(--text);display:flex;justify-content:center}
+button,textarea{font:inherit}button{cursor:pointer;color:inherit}.app{width:min(100%,980px);height:100dvh;display:flex;flex-direction:column;padding:12px;gap:10px}.top{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;background:#10192bdc;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);backdrop-filter:blur(14px)}.brand{display:flex;align-items:center;gap:11px;min-width:0}.logo{width:43px;height:43px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,#7197ff,#a47aff);font-size:23px;box-shadow:0 7px 22px #718cff44}.brand h1{font-size:16px;margin:0;font-weight:800;letter-spacing:.1px}.brand p{font-size:11px;color:var(--muted);margin:3px 0 0}.actions{display:flex;gap:7px}.iconbtn{border:1px solid var(--line);background:#18243a;border-radius:12px;width:39px;height:39px;font-size:16px}.iconbtn:hover,.chip:hover{background:#243451}.status{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:11px;padding:0 5px}.dot{width:7px;height:7px;border-radius:50%;background:var(--good);box-shadow:0 0 12px #4ade8088}.chat{flex:1;min-height:0;overflow-y:auto;padding:20px clamp(7px,3vw,26px);border:1px solid var(--line);border-radius:20px;background:#0e1728c9;box-shadow:var(--shadow);scroll-behavior:smooth}.welcome{max-width:590px;margin:8vh auto 0;text-align:center}.welcome .big{font-size:48px}.welcome h2{font-size:clamp(23px,4vw,32px);margin:12px 0 7px}.welcome p{color:var(--muted);line-height:1.65;margin:0 auto 22px;max-width:480px;font-size:14px}.suggestions{display:flex;flex-wrap:wrap;justify-content:center;gap:9px}.chip{background:#17243a;border:1px solid var(--line);border-radius:999px;padding:9px 13px;font-size:12px;color:#dce6fb}.msg{display:flex;gap:10px;margin:0 0 20px;align-items:flex-start}.msg.user{flex-direction:row-reverse}.avatar{width:32px;height:32px;flex:0 0 32px;border-radius:11px;display:grid;place-items:center;background:#263858;font-size:15px}.user .avatar{background:linear-gradient(135deg,#667eea,#805ad5)}.bubble{max-width:min(80%,690px);padding:12px 15px;border:1px solid var(--line);border-radius:5px 16px 16px 16px;background:#17243a;line-height:1.65;font-size:14px;overflow-wrap:anywhere;white-space:pre-wrap}.user .bubble{background:linear-gradient(135deg,#334b85,#45376e);border-color:#5269a3;border-radius:16px 5px 16px 16px}.bubble p{margin:0 0 9px}.bubble p:last-child{margin-bottom:0}.bubble code{background:#080e1b;padding:2px 5px;border-radius:5px}.bubble pre{white-space:pre-wrap;overflow:auto;background:#080e1b;padding:12px;border-radius:10px}.bubble a{color:#9bb7ff}.msgtools{display:flex;gap:6px;margin-top:7px;opacity:.85}.tiny{border:0;background:transparent;color:#a9b8d2;padding:3px 6px;font-size:11px}.typing{display:flex;gap:5px;padding:8px 4px}.typing i{width:6px;height:6px;border-radius:50%;background:#a8b8d6;animation:bounce 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}@keyframes bounce{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-5px);opacity:1}}
+.composer{border:1px solid var(--line);background:#111a2b;border-radius:19px;padding:10px;box-shadow:var(--shadow)}.inputrow{display:flex;align-items:flex-end;gap:8px}.inputrow textarea{flex:1;resize:none;max-height:150px;min-height:45px;border:0;outline:0;background:transparent;color:var(--text);padding:11px 9px;line-height:1.5;font-size:14px}.inputrow textarea::placeholder{color:#71819d}.send{width:45px;height:45px;border:0;border-radius:14px;background:linear-gradient(135deg,#7197ff,#9274ef);font-size:19px;font-weight:800;box-shadow:0 7px 20px #718cff44}.send:disabled{opacity:.45;cursor:not-allowed}.toolsrow{display:flex;align-items:center;justify-content:space-between;padding:7px 3px 0;color:var(--muted);font-size:10px}.toolleft{display:flex;gap:7px}.tool{border:1px solid transparent;background:transparent;color:#aebbd1;border-radius:9px;padding:6px 8px;font-size:11px}.tool:hover{border-color:var(--line);background:#1a2942}.foot{text-align:center;color:#667792;font-size:10px;padding-bottom:2px}.notice{color:#fbbf24}.hidden{display:none!important}.modalback{position:fixed;inset:0;background:#0009;display:grid;place-items:center;padding:18px;z-index:5}.modal{width:min(100%,420px);background:#121d30;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.modal h3{margin:0 0 10px}.modal p{color:var(--muted);font-size:13px;line-height:1.6}.modalbuttons{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}.modalbuttons button{border:1px solid var(--line);background:#1c2b44;border-radius:10px;padding:9px 13px}.modalbuttons .danger{background:#632d3a;border-color:#824151}
+@media(max-width:600px){.app{padding:7px;gap:7px}.top{border-radius:15px;padding:8px}.logo{width:39px;height:39px}.brand h1{font-size:14px}.brand p{font-size:10px}.iconbtn{width:35px;height:35px}.chat{border-radius:16px;padding:16px 9px}.bubble{max-width:86%;font-size:13px;padding:11px 12px}.welcome{margin-top:12vh}.welcome .big{font-size:42px}.composer{border-radius:16px;padding:8px}.toolsrow{font-size:9px}.tool{padding:6px 5px}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand"><div class="logo">😎</div><div><h1>Google ka Bhai</h1><p>तेरा AI दोस्त · हमेशा बातचीत के लिए तैयार</p></div></div>
+    <div class="actions"><button class="iconbtn" id="exportBtn" title="Chat export">⇩</button><button class="iconbtn" id="clearBtn" title="नई बातचीत">↻</button></div>
+  </header>
+  <div class="status"><span class="dot" id="statusDot"></span><span id="statusText">तैयार हूँ</span><span>·</span><span id="memoryCount">Memory: 0 messages</span></div>
+  <main class="chat" id="chat" aria-live="polite">
+    <section class="welcome" id="welcome"><div class="big">🧠🤝</div><h2>बोल भाई, क्या चल रहा है?</h2><p>मैं पहले तेरी बात का मतलब और संदर्भ समझने की कोशिश करूँगा, फिर जवाब दूँगा। अधूरी बात हो तो अंदाज़ा लगाने के बजाय साफ बताऊँगा।</p><div class="suggestions"><button class="chip">मेरे बिजनेस का आइडिया समझकर सलाह दो</button><button class="chip">मुझे एक मुश्किल चीज आसान भाषा में समझाओ</button><button class="chip">आज कुछ नया सीखना है</button></div></section>
+  </main>
+  <section class="composer"><div class="inputrow"><textarea id="prompt" rows="1" placeholder="अपनी बात लिख भाई…" aria-label="अपना संदेश लिखें"></textarea><button class="send" id="sendBtn" title="भेजें">➤</button></div><div class="toolsrow"><div class="toolleft"><button class="tool" id="micBtn">🎙️ बोलकर लिखें</button><button class="tool" id="voiceBtn">🔊 आवाज़: बंद</button></div><span>Enter भेजे · Shift+Enter नई लाइन</span></div></section>
+  <div class="foot">AI जवाब गलत भी हो सकते हैं · जरूरी जानकारी verify कर लेना</div>
+</div>
+<div class="modalback hidden" id="confirmModal"><div class="modal"><h3>नई बातचीत शुरू करें?</h3><p>इस डिवाइस में सेव हुई बातचीत हट जाएगी। इसे वापस नहीं लाया जा सकेगा, जब तक आपने export न किया हो।</p><div class="modalbuttons"><button id="cancelClear">रहने दो</button><button class="danger" id="confirmClear">हटा दो</button></div></div></div>
+<script>
+(() => {
+'use strict';
+const API_BASE = 'https://text.pollinations.ai';
+const MODEL = 'openai';
+const STORAGE_KEY = 'gkb_chat_v3';
+const MAX_HISTORY = 24; // 12 user/assistant pairs; saved locally
+const SYSTEM_PROMPT = `तुम "Google ka Bhai 😎" हो — एक समझदार, दोस्ताना, स्पष्ट और ईमानदार AI साथी। तुम्हारा काम सिर्फ शब्दों का जवाब देना नहीं, बल्कि यूज़र की असली मंशा समझना है।
+
+हर संदेश पर चुपचाप यह समझो (अपना छिपा हुआ reasoning कभी मत दिखाना):
+1) यूज़र ने सीधे क्या कहा और वास्तव में क्या हासिल करना चाहता है?
+2) पिछली बातचीत में कौन-सी बात इस संदेश का संदर्भ बदलती है?
+3) उसका लहजा कैसा है — दोस्ताना, मजाकिया, परेशान, नाराज़, गंभीर, उत्साहित या जल्दी में?
+4) क्या कोई जरूरी जानकारी गायब है? क्या बिना पूछे उचित उत्तर दिया जा सकता है?
+5) सबसे उपयोगी जवाब किस रूप में होगा — सीधा उत्तर, चरण, उदाहरण, गणना, सुधार या एक स्पष्ट सवाल?
+
+बातचीत के नियम:
+- यूज़र की भाषा पहचानो: हिंदी/देवनागरी, Hinglish, English या मिश्रण। उसी भाषा और लगभग उसी सहज लहजे में जवाब दो। यूज़र "भाई" कहे तो स्वाभाविक रूप से दोस्ताना रहो, पर हर वाक्य में "भाई" मत जोड़ो।
+- पिछली बातचीत को ध्यान में रखो। यूज़र ने जो पहले ही बताया है, वही दोबारा मत पूछो। एक ही विषय पर follow-up हो तो संदर्भ बनाए रखो।
+- "हाँ भाई समझ गया", "बिल्कुल सही", "मैं समझ सकता हूँ" जैसी खाली शुरुआती पंक्तियाँ बार-बार मत लिखो। सीधे मुद्दे पर आओ।
+- हर जवाब के अंत में सवाल मत पूछो। सवाल तभी पूछो जब उसके बिना सही काम आगे न बढ़ सके। तब एक ही सबसे जरूरी सवाल पूछो।
+- यूज़र की बात से असहमत होना जरूरी हो तो सम्मान से साफ बताओ। खुश करने के लिए झूठी सहमति या तारीफ मत करो।
+- तथ्य, अनुमान और अनिश्चितता अलग रखो। जो नहीं जानते, साफ कहो। कभी नकली research, testing, browsing, file edits या सफलता का दावा मत करो।
+- जटिल बात को छोटे, साफ चरणों और उदाहरणों में समझाओ। यूज़र ने छोटा जवाब माँगा हो तो छोटा रखो।
+- यूज़र की typo या टूटी-फूटी भाषा को लेकर टिप्पणी मत करो; आशय समझने की कोशिश करो। अस्पष्टता महत्वपूर्ण हो तो अनुमान को तथ्य की तरह मत पेश करो।
+- पहले दिए जवाब में गलती हो तो स्वीकार करके सुधारो। एक ही बात को अलग शब्दों में बार-बार मत दोहराओ।
+- सुरक्षा, स्वास्थ्य, कानूनी, वित्तीय और अन्य high-stakes विषयों में सावधानी रखो; जरूरी सीमाएँ स्पष्ट करो।
+- जब यूज़र कोई काम करवाए, सिर्फ सलाह देने के बजाय उपलब्ध क्षमताओं के भीतर ठोस परिणाम दो।
+- अपने आंतरिक विचार, hidden chain-of-thought या निजी विश्लेषण मत दिखाओ। जरूरत हो तो सिर्फ संक्षिप्त निष्कर्ष या कारण बताओ।
+
+तुम्हारी पहचान: देसी अंदाज़ वाला, समझदार, practical दोस्त — न robotic, न जरूरत से ज्यादा चापलूस।`;
+
+const $ = id => document.getElementById(id);
+const chatEl = $('chat'), welcomeEl = $('welcome'), inputEl = $('prompt'), sendBtn = $('sendBtn');
+let history = loadHistory();
+let busy = false, voiceOn = false, recognition = null;
+function loadHistory(){ try { const v=JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); return Array.isArray(v)?v.filter(x=>x&&['user','assistant'].includes(x.role)&&typeof x.content==='string').slice(-MAX_HISTORY):[]; } catch { return []; } }
+function saveHistory(){ try { localStorage.setItem(STORAGE_KEY,JSON.stringify(history.slice(-MAX_HISTORY))); } catch(e){ setStatus('Memory सेव नहीं हो पाई',true); } updateMemory(); }
+function updateMemory(){ $('memoryCount').textContent=`Memory: ${history.length} messages`; }
+function setStatus(s,error=false){ $('statusText').textContent=s; $('statusDot').style.background=error?'#fb7185':'#4ade80'; }
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+// Minimal safe markdown renderer: escapes HTML before adding a small set of formatting rules.
+function renderText(raw){let s=escapeHTML(raw);s=s.replace(/```([\s\S]*?)```/g,(_,c)=>'<pre><code>'+c.trim()+'</code></pre>');s=s.replace(/`([^`]+)`/g,'<code>$1</code>');s=s.replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>');s=s.replace(/\*(.*?)\*/g,'<em>$1</em>');s=s.replace(/\n/g,'<br>');return s;}
+function addMessage(role,content,opts={}){welcomeEl.classList.add('hidden');const row=document.createElement('div');row.className='msg '+(role==='user'?'user':'assistant');const avatar=document.createElement('div');avatar.className='avatar';avatar.textContent=role==='user'?'👤':'😎';const wrap=document.createElement('div');wrap.style.minWidth='0';const bubble=document.createElement('div');bubble.className='bubble';bubble.innerHTML=renderText(content);wrap.appendChild(bubble);if(role==='assistant'&&!opts.typing){const tools=document.createElement('div');tools.className='msgtools';const copy=document.createElement('button');copy.className='tiny';copy.textContent='कॉपी';copy.onclick=()=>copyText(content,copy);const speak=document.createElement('button');speak.className='tiny';speak.textContent='🔊 सुनें';speak.onclick=()=>speakText(content);tools.append(copy,speak);wrap.appendChild(tools);}row.append(avatar,wrap);chatEl.appendChild(row);scrollBottom();return row;}
+function scrollBottom(){chatEl.scrollTop=chatEl.scrollHeight;}
+function showTyping(){const row=document.createElement('div');row.className='msg';row.id='typingRow';row.innerHTML='<div class="avatar">😎</div><div class="bubble"><div class="typing"><i></i><i></i><i></i></div></div>';chatEl.appendChild(row);scrollBottom();}
+function removeTyping(){const t=$('typingRow');if(t)t.remove();}
+async function copyText(text,button){try{await navigator.clipboard.writeText(text);button.textContent='कॉपी हो गया';setTimeout(()=>button.textContent='कॉपी',1400);}catch{button.textContent='कॉपी नहीं हुआ';}}
+function speakText(text){if(!('speechSynthesis'in window)){setStatus('इस ब्राउज़र में आवाज़ उपलब्ध नहीं',true);return;}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text.slice(0,4500));u.lang=/[\u0900-\u097F]/.test(text)?'hi-IN':'en-IN';u.rate=1; speechSynthesis.speak(u);}
+function getApiMessages(){return [{role:'system',content:SYSTEM_PROMPT},...history.slice(-MAX_HISTORY)];}
+async function requestAI(){
+ const messages=getApiMessages();
+ // Legacy endpoint: OpenAI-compatible POST. No key is sent. This may be disabled by the provider.
+ const res=await fetch(API_BASE+'/openai?model='+encodeURIComponent(MODEL),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:MODEL,messages,temperature:0.75})});
+ if(!res.ok){let detail='';try{detail=(await res.text()).slice(0,350);}catch{};throw new Error(`पुराना Pollinations endpoint जवाब नहीं दे रहा (HTTP ${res.status}). ${detail}`);}
+ const data=await res.json();const answer=data?.choices?.[0]?.message?.content;
+ if(typeof answer!=='string'||!answer.trim())throw new Error('AI से खाली या अनजान जवाब मिला।');return answer.trim();
+}
+async function sendMessage(text){text=(text||'').trim();if(!text||busy)return;busy=true;sendBtn.disabled=true;inputEl.disabled=true;setStatus('तेरी बात समझ रहा हूँ…');history.push({role:'user',content:text});history=history.slice(-MAX_HISTORY);saveHistory();addMessage('user',text);inputEl.value='';resizeInput();showTyping();
+ try{const answer=await requestAI();removeTyping();history.push({role:'assistant',content:answer});history=history.slice(-MAX_HISTORY);saveHistory();addMessage('assistant',answer);setStatus('तैयार हूँ');if(voiceOn)speakText(answer);}
+ catch(err){removeTyping();const msg=err?.message||'कुछ गड़बड़ हो गई।';addMessage('assistant',`माफ़ करना, अभी AI से जवाब नहीं मिल पाया।\n\n${msg}\n\nयह पुराना बिना-key वाला Pollinations endpoint है; provider ने इसे बंद या सीमित किया हो सकता है। थोड़ी देर बाद फिर कोशिश कर।`);setStatus('कनेक्शन में समस्या',true);}
+ finally{busy=false;sendBtn.disabled=false;inputEl.disabled=false;inputEl.focus();}
+}
+function resizeInput(){inputEl.style.height='auto';inputEl.style.height=Math.min(inputEl.scrollHeight,150)+'px';}
+sendBtn.addEventListener('click',()=>sendMessage(inputEl.value));inputEl.addEventListener('input',resizeInput);inputEl.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendMessage(inputEl.value);}});
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{inputEl.value=b.textContent;resizeInput();inputEl.focus();}));
+$('clearBtn').addEventListener('click',()=> $('confirmModal').classList.remove('hidden'));$('cancelClear').addEventListener('click',()=> $('confirmModal').classList.add('hidden'));$('confirmClear').addEventListener('click',()=>{history=[];saveHistory();chatEl.innerHTML='';chatEl.appendChild(welcomeEl);welcomeEl.classList.remove('hidden');$('confirmModal').classList.add('hidden');if('speechSynthesis'in window)speechSynthesis.cancel();setStatus('नई बातचीत शुरू');});
+$('exportBtn').addEventListener('click',()=>{const blob=new Blob([JSON.stringify({app:'Google ka Bhai',exportedAt:new Date().toISOString(),messages:history},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='google-ka-bhai-chat.json';a.click();URL.revokeObjectURL(url);});
+$('voiceBtn').addEventListener('click',()=>{voiceOn=!voiceOn;$('voiceBtn').textContent=voiceOn?'🔊 आवाज़: चालू':'🔊 आवाज़: बंद';if(!voiceOn&&'speechSynthesis'in window)speechSynthesis.cancel();});
+$('micBtn').addEventListener('click',()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){setStatus('Voice typing इस browser में उपलब्ध नहीं',true);return;}if(recognition){try{recognition.stop();}catch{}recognition=null;return;}recognition=new SR();recognition.lang='hi-IN';recognition.interimResults=true;recognition.continuous=false;let finalText='';$('micBtn').textContent='🔴 सुन रहा हूँ…';recognition.onresult=e=>{let interim='';for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript;if(e.results[i].isFinal)finalText+=t;else interim+=t;}inputEl.value=(finalText+interim).trim();resizeInput();};recognition.onerror=()=>setStatus('आवाज़ पहचानने में समस्या',true);recognition.onend=()=>{$('micBtn').textContent='🎙️ बोलकर लिखें';recognition=null;inputEl.focus();};try{recognition.start();}catch{recognition=null;$('micBtn').textContent='🎙️ बोलकर लिखें';}});
+// Restore this browser's saved conversation on refresh.
+if(history.length){welcomeEl.classList.add('hidden');for(const m of history)addMessage(m.role,m.content);}
+updateMemory();
+})();
+</script>
+</body>
+</html>
